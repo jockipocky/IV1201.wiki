@@ -1,15 +1,21 @@
-This is a preliminary design and not yet finalized.
+# Monolithic architecture with client-side rendering
 
-# MVP - Model, view, presenter
+We chose to develop a client–server architecture with a client-side rendered Single Page Application built in Vue.js and a separate REST API backend. The goal is to create a system that follows modern industry standards while remaining easy to develop and maintain.
 
-The code for this project is structured according to the Model, view, presenter design pattern. The model contains the state of the application as well as active data, the presenter communicates this information to the view, and the view is the interface which the user can interact with to affect the state of the application (again, through the presenter).
+Both the frontend and backend are implemented as monolithic applications. The frontend consists of a single Vue.js application that is built and deployed as one unit, while the backend consists of a single REST API service that exposes all server-side functionality. Although the system is distributed across multiple components (frontend, backend, and database), each component itself is monolithic rather than microservice-based. We chose to do this to reduce architectural complexity and make development easier while still supporting horizontal scaling and cloud deployment.
 
-On top of this, the system uses an integration layer which is responsible for forwarding communication between the model and the data layer.
+The frontend will be responsible for all presentation logic and user interaction using client-side rendering. The Vue.js application will communicate with the backend through HTTPS using a RESTful JSON API. Cross-Origin Resource Sharing (CORS) will be enabled to allow secure communication between the frontend and backend, which will be deployed as separate cloud services. The goal is to host both using Heroku.
 
-# Client-side rendering with a monolithic architecture
+The backend will be implemented as a stateless REST API. It will be responsible for authentication, authorization, business logic, validation, transaction handling, logging, and communication with the database. All persistent data will be stored in a managed PostgreSQL database hosted on Heroku, to which we will migrate the previous SQL database that came with the assignment. The backend will act as the single entry point to the data layer and enforce all business rules.
 
-????
+The goal is for this design to be robust enough to enable future expansion such as the addition of a mobile client which could reuse the same REST API.
 
-# Frameworks
+# MVVM/MVP front-end and layered back-end
 
-The web-app is developed using Node.js through GitHub-enabled collaboration. Additionally, the web-app is built using the Vue framework and will be deployed through the Platform-as-a-service Heroku. The database will be built using Heroku Postgres.
+The front-end will follow something like a MVVM design pattern, where the application's interface (View) will be separated from the business logic and data (Model) through a mediator which you could call a presenter in the MVP pattern (Model-view-presenter) or ViewModel in the MVVM pattern.
+
+Our back-end will also follow a layered architectural approach in order to separate concerns as well as possible. Including: a controller layer exposing REST endpoints (acting as the entry point to our backend) and handling HTTP requests, authentication and response formatting. A service layer containing business logic which implements the use case of the recruitment system we are trying to build. A repository layer responsible for accessing the external database (data layer). And lastly a domain layer which keeps representations of the relevant entities in our system (applications, users, etc).
+
+# Disclaimer
+
+We are still learning about all these concepts and so this page might change a bit in the future.
