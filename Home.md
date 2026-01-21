@@ -1,1 +1,1 @@
-Welcome to the IV1201 wiki!
+Welcome to the wiki for our web application project for the course IV1201 VT26. This wiki will contain all the information we as a project group document about our design decisions. Find the first article about our overaching architectural design decisions [here](Overarching-architectural-design).
