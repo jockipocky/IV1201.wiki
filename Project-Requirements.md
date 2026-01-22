@@ -101,7 +101,6 @@
 ## 3. Packing
 
 - Web app should be available and deployed on cloud service.
-- System should log all major system events.
 - Source code should be easily interpreted by developers outside of the development team.
 
 ## 4. Logging
