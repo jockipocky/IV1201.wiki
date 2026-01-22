@@ -1,5 +1,5 @@
-RDBMS,
-IDE,
-Framework,
-Build tools,
-Git github
+# RDBMS
+# IDE
+# Framework
+# Build tools
+# Git github
