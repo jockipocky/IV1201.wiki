@@ -81,12 +81,25 @@
 
 
 
-Use cases: 
-
-* 5.1 Create Account 
-* 5.2 Login
-* 5.3 Apply for a Position
-* 5.4 List All Applications
-* 5.5 Manage an Application 
 
 # Non-functional Requirements (Requirements that do not concern **what** the program should do, but **how** it should work)
+
+## 1. Usability
+
+- The system shall be usable through modern web browsers:
+  - Chrome
+  - Firefox
+  - Edge
+  - Safari
+
+## 2. Security
+
+- User passwords shall be stored securely using hashing.
+- Access to system functionality shall be restricted based on user roles (applicant or recruiter).
+- The system shall prevent unauthorized access to job applications and personal data.
+
+## 3. Packing
+
+- Web app should be available and deployed on cloud service
+- System should log all major system events
+- Source code should be easily interpreted by developers outside of the development team
