@@ -16,6 +16,8 @@ The front-end will follow something like a MVVM design pattern, where the applic
 
 Our back-end will also follow a layered architectural approach in order to separate concerns as well as possible. Including: a controller layer exposing REST endpoints (acting as the entry point to our backend) and handling HTTP requests, authentication and response formatting. A service layer containing business logic which implements the use case of the recruitment system we are trying to build. A repository layer responsible for accessing the external database (data layer). And lastly a domain layer which keeps representations of the relevant entities in our system (applications, users, etc).
 
+The back-end will also host a simple GUI with documentation explaining the use-cases for the REST API as well as instructions for how to use it.
+
 # Disclaimer
 
 We are still learning about all these concepts and so this page might change a bit in the future.
