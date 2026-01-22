@@ -5,4 +5,4 @@ Agreed IDE for this project will be visual studio code. Having all developers us
 
 # Framework
 # Build tools
-# Git github
+# GitHub version control
