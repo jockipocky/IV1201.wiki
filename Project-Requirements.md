@@ -95,11 +95,20 @@
 ## 2. Security
 
 - User passwords shall be stored securely using hashing.
-- Access to system functionality shall be restricted based on user roles (applicant or recruiter).
+- Access to system functionality shall be restricted based on login and user roles (applicant or recruiter).
 - The system shall prevent unauthorized access to job applications and personal data.
 
 ## 3. Packing
 
-- Web app should be available and deployed on cloud service
-- System should log all major system events
-- Source code should be easily interpreted by developers outside of the development team
+- Web app should be available and deployed on cloud service.
+- System should log all major system events.
+- Source code should be easily interpreted by developers outside of the development team.
+
+## 4. Logging
+- The system should log all major system events.
+- The logging should be performed by the application itself, not only by frameworks.
+
+## 5. Performance
+- The system needs to be able to handle up to 15 000 applications in the span of a two week period (client demand).
+- The system needs to be horizontally scalable.
+- The system needs to feel acceptably responsive in terms of visual feedback and response times to input and requests.
