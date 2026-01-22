@@ -5,6 +5,8 @@ Agreed IDE for this project will be visual studio code. Having all developers us
 
 # Framework
 
+The front-end will be built using the Vue.js framework due to its ease of use and modularity, while the back-end will use Express.js since it simplifies the process of building server-side applications and APIs by providing a robust set of features for handling HTTP requests, routing and more.
+
 # Build tools
 
 The project will use Node.js.
