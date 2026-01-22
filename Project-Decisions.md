@@ -13,3 +13,4 @@ The project will use GitHub for its version control, with each project member ow
 
 # Social organization
 
+The team works in a flat social hierarchy where decisions are taken democratically amongst all team members. We have committed to meeting at least once per week, with the goal of keeping each member's progress and work in the project as transparent to the group as possible. Additionally, we will be trying to break down the project into managably sized tasks and distribute those tasks between the members in as equal a fashion as possible. All members are free to ask for help with their tasks if necessary, and some tasks will inevitably be connected to others and require closer collaboration.
