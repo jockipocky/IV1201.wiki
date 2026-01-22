@@ -1,4 +1,7 @@
 # RDBMS
+
+The project will use Heroku PostgreSQL as its relational database, and will communicate with that database exclusively through the repository layer of the back-end web-app.
+
 # IDE
 
 Agreed IDE for this project will be visual studio code. Having all developers using the same IDE eliminates risk of potential conflicts when merging developed software.
