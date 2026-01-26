@@ -28,4 +28,6 @@ The back-end will also host a simple GUI with documentation explaining the use-c
 
 # Disclaimer
 
-We are still learning about all these concepts and so this page might change a bit in the future.
+We are still learning about all these concepts and so this page might change a bit in the future. We are for example considering going back to an initial design which followed a monolithic architecture instead, still using REST, and following Leif's recorded lecture on specifically monolithic designs with client-side rendering. That would look something like:
+
+![Initial system architecture diagram](https://media.discordapp.net/attachments/1460227800848928873/1464239348672237733/image.png?ex=69780a68&is=6976b8e8&hm=b0f54f05c35f89ea341eed113c95dbb52784014d6b0095333224d524ccf5861c&=&format=webp&quality=lossless)
