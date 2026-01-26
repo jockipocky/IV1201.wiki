@@ -1,3 +1,6 @@
+# Code conventions
+ Fill in this later (camel case etc)
+
 # RDBMS
 
 The project will use Heroku PostgreSQL as its relational database, and will communicate with that database exclusively through the repository layer of the back-end web-app.
