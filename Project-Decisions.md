@@ -1,5 +1,7 @@
 # Code conventions
- Fill in this later (camel case etc)
+- Naming convention: camel-case and as descriptive a name as possible.
+- Formatting/layout: tab-indentation and not space indentation. Line breaks when a row becomes difficult to read.
+- Documentation: all changes are properly documented in each git merge message, and the code itself includes clear commentary within each file to explain every new function or block of code. Top of each file should declare the purpose of that file and preferably its use-cases.
 
 # RDBMS
 
@@ -15,13 +17,26 @@ The front-end will be built using the Vue.js framework due to its ease of use an
 
 # Build tools
 
-The project will use Node.js.
+The project will use Node.js as its primary build tool.
 
 
 # GitHub version control
 
-The project will use GitHub for its version control, with each project member owning a separate branch. The rule is for branch-merging to main to occur often in order to avoid large merge conflicts when adding a lot of work at once.
+The project will use GitHub for its version control, and each new feature that a team member implements will be encapsulated in a single branch. The work flow will be as such that a team member picks a task from the GitHub projects page, creates a branch for it, implements the change, and merges and deletes their branch when finished. This should preferably lead to branch-merging occurring more often which might help us avoiding large merge conflicts when adding a lot of work at once.
+
+Each github commit message should be short and informative, with a prefix added to it for added clarity. These prefixes include:
+
+- [RFR] Code refectoring
+- [WIP] Work in progress
+- [FIX] Bug fix
+- [FTR] New feature
+
+# Task organisation and distribution
+
+The project uses a GitHub project page to organize its tasks and their statuses. This way, the team has a visual dashboard available to them which shows the progress being made in real time, and makes it clear whenever the team is falling behind on a delivery. Each week we establish which items from the task list need to be completed before the next group report, sort of like a sprint planning session in the SCRUM framework.
+
+If a team member has picked up an item and subsequently struggles to deliver it in time, it is their responsibility to report the issues to the group such that we can work together to fix the blocker. We're all here to learn and there is no shame in struggling to implement a new library or framework.
 
 # Social organization
 
-The team works in a flat social hierarchy where decisions are taken democratically amongst all team members. We have committed to meeting at least once per week, with the goal of keeping each member's progress and work in the project as transparent to the group as possible. Additionally, we will be trying to break down the project into managably sized tasks and distribute those tasks between the members in as equal a fashion as possible. All members are free to ask for help with their tasks if necessary, and some tasks will inevitably be connected to others and require closer collaboration.
+The team works in a flat social hierarchy where decisions are taken democratically among all team members. We have committed to meeting at least once per week, with the goal of keeping each member's progress and work in the project as transparent to the group as possible. Each team meeting has to book the next one to make sure it actually happens. Additionally, we will be trying to break down the project into appropriately sized tasks and distribute those tasks between the members in as equal a fashion as possible. All members are free to ask for help with their tasks if necessary, and some tasks will inevitably be connected to others and require closer collaboration.
