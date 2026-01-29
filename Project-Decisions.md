@@ -7,6 +7,10 @@
 
 The project will use Heroku PostgreSQL as its relational database, and will communicate with that database exclusively through the repository layer of the back-end web-app.
 
+## Migration
+
+The old database contains users who do not currently have a username or password associated with them. Instead, they only have an email address and personal number. To remedy this, since the project description requires logins to use specifically a username and password as parameters, legacy users can upgrade their accounts using a recovery code associated with their person. This project will pretend and assume that this recovery code has been sent to their email-addresses in tandem with the system upgrade being implemented. The recovery code will serve as a one-time password on the account upgrade page, and will lead to all old users assigning themselves a new username and password.
+
 # IDE
 
 Agreed IDE for this project will be visual studio code. Having all developers using the same IDE eliminates risk of potential conflicts when merging developed software.
