@@ -31,7 +31,7 @@ Each github commit message should be short and informative, with a prefix added 
 - [FIX] Bug fix
 - [FTR] New feature
 
-# Task organisation and distribution
+# Task organisation (GitHub Projects)
 
 The project uses a GitHub project page to organize its tasks and their statuses. This way, the team has a visual dashboard available to them which shows the progress being made in real time, and makes it clear whenever the team is falling behind on a delivery. Each week we establish which items from the task list need to be completed before the next group report, sort of like a sprint planning session in the SCRUM framework.
 
