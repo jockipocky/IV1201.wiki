@@ -61,3 +61,7 @@ The team works in a flat social hierarchy where decisions are taken democratical
 
 # Logging
 Logging occurs for both the front-end and back-end on their respective hosting services. For the back-end web app we can browse logging events on the project dashboard, including request payloads and specific endpoints accessed, this is our primary logging source.
+
+# Browser testing
+
+The team ha decided to do a rudimentary form of browser testing. These will primarily be done manually following step-by-step instructions with manual verification of the validity of the functions and outputs the tester sees. That said, the team will attempt to produce some automatic end to end testing on the front end for different browsers using Cypress as well if time allows it.
