@@ -58,3 +58,6 @@ If a team member has picked up an item and subsequently struggles to deliver it 
 # Social organization
 
 The team works in a flat social hierarchy where decisions are taken democratically among all team members. We have committed to meeting at least once per week, with the goal of keeping each member's progress and work in the project as transparent to the group as possible. Each team meeting has to book the next one to make sure it actually happens. Additionally, we will be trying to break down the project into appropriately sized tasks and distribute those tasks between the members in as equal a fashion as possible. All members are free to ask for help with their tasks if necessary, and some tasks will inevitably be connected to others and require closer collaboration.
+
+# Logging
+Logging occurs for both the front-end and back-end on their respective hosting services. For the back-end web app we can browse logging events on the project dashboard, including request payloads and specific endpoints accessed, this is our primary logging source.
