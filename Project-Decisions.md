@@ -20,6 +20,11 @@ This is not entirely final and we are still discussing wether or not to create a
 ## Password hashing
 We have decided to hash the passwords using the bcrypt JS library, and chose to adapt the previous system to this new one by running a one-time script which iterated over all previously registered passwords, encrypting each one to the new standard and updating the person table with this new info.
 
+# Front-end decisions
+
+## Profile as opposed to application
+We have chosen to represent each person's application as an individual profile that they can continously update and or change. This way, applicants can revisit their application and change availabilities or competencies as time goes on, while recruiters accept/decline applicants based on the latest information. In this way, applicants don't "submit an application" per say, they just register a profile and then exist in the database for recruiters to look at.
+
 # IDE
 
 Agreed IDE for this project will be visual studio code. Having all developers using the same IDE eliminates risk of potential conflicts when merging developed software.
