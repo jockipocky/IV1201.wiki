@@ -17,6 +17,9 @@ We have decided to represent an "application" as the collective information abou
 
 This is not entirely final and we are still discussing wether or not to create a new separate "application" table for the sake of normalisation and readability.
 
+## Password hashing
+We have decided to hash the passwords using the bcrypt JS library, and chose to adapt the previous system to this new one by running a one-time script which iterated over all previously registered passwords, encrypting each one to the new standard and updating the person table with this new info.
+
 # IDE
 
 Agreed IDE for this project will be visual studio code. Having all developers using the same IDE eliminates risk of potential conflicts when merging developed software.
