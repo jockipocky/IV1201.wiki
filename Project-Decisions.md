@@ -64,4 +64,4 @@ Logging occurs for both the front-end and back-end on their respective hosting s
 
 # Browser testing
 
-The team ha decided to do a rudimentary form of browser testing. These will primarily be done manually following step-by-step instructions with manual verification of the validity of the functions and outputs the tester sees. That said, the team will attempt to produce some automatic end to end testing on the front end for different browsers using Cypress as well if time allows it.
+We have implemented browser testing using Cypress in the front-end, which tests all of our pages and their basic functionalities for the browsers Firefox, Chrome and Edge. These tests can be run using npx cypress run --browser=x . For Safari-testing, we have produced a manual checklist which a macuser on the team has to check by hand for now.
