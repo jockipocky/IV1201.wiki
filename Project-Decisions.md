@@ -65,3 +65,11 @@ Logging occurs for both the front-end and back-end on their respective hosting s
 # Browser testing
 
 We have implemented browser testing using Cypress in the front-end, which tests all of our pages and their basic functionalities for the browsers Firefox, Chrome and Edge. These tests can be run using npx cypress run --browser=x . For Safari-testing, we have produced a manual checklist which a macuser on the team has to check by hand for now.
+
+# Back-end Testing
+
+We have decided on using JEST for testing in the backend. We are going to focus most focus on unit testing to make sure that all components work as inteded and if time allows intergration and E2E testing will also be added.
+
+# Front-end Testing
+
+We decided on using Vitest, which is simple and developer-friendly. Main focus will be on unit testing and making sure that all components and functions work. The rendering of views and making sure that componentes renders correctly will not be the main focus since we are testing these things when we do the browser testing.  
