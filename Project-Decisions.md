@@ -25,6 +25,12 @@ We have decided to hash the passwords using the bcrypt JS library, and chose to 
 ## Profile as opposed to application
 We have chosen to represent each person's application as an individual profile that they can continously update and or change. This way, applicants can revisit their application and change availabilities or competencies as time goes on, while recruiters accept/decline applicants based on the latest information. In this way, applicants don't "submit an application" per say, they just register a profile and then exist in the database for recruiters to look at.
 
+# Back-end decisions
+
+## CORS
+
+The team have decided to limit CORS to specifically the PUT, POST and GET functions since no other function will be necessary for the project. If in the future, a future team would like to expand upon the app and implement other methods they are welcome to change this in the server.js file in the backend project folder.
+
 # IDE
 
 Agreed IDE for this project will be visual studio code. Having all developers using the same IDE eliminates risk of potential conflicts when merging developed software.
